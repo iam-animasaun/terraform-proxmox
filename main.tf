@@ -32,6 +32,6 @@ moved {
 }
 
 moved {
-  from = proxmox_virtual_environment_container.node["ansible-controller"]
-  to   = module.lxc["ansible-controller"].proxmox_virtual_environment_container.this
+  from = proxmox_virtual_environment_container.node["sonarqube"]
+  to   = module.lxc["sonarqube"].proxmox_virtual_environment_container.this
 }
