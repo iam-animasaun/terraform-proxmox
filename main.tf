@@ -1,8 +1,8 @@
 locals {
   cts = {
-    ansible-controller = { id = 301, ip = "192.168.20.31", mem = 512,  cores = 1, disk = 4 }
-    jenkins-master     = { id = 302, ip = "192.168.20.32", mem = 1624, cores = 1, disk = 10 }
-    jenkins-agent      = { id = 303, ip = "192.168.20.33", mem = 1024, cores = 1, disk = 8 }
+    sonarqube = { id = 301, ip = "192.168.20.31", mem = 3072,  cores = 1, disk = 4, swap = 512 }
+    jenkins-master     = { id = 302, ip = "192.168.20.32", mem = 1024, cores = 1, disk = 10, swap = 512 }
+    jenkins-agent      = { id = 303, ip = "192.168.20.33", mem = 3072, cores = 2, disk = 8, swap = 1024 }
   }
 }
 
