@@ -1,8 +1,8 @@
 locals {
   cts = {
-    sonarqube = { id = 301, ip = "192.168.20.31", mem = 3072,  cores = 1, disk = 4, swap = 512 }
-    jenkins-master     = { id = 302, ip = "192.168.20.32", mem = 1024, cores = 1, disk = 10, swap = 512 }
-    jenkins-agent      = { id = 303, ip = "192.168.20.33", mem = 3072, cores = 2, disk = 8, swap = 1024 }
+    sonarqube = { id = 301, ip = "192.168.20.31", mem = 3072,  cores = 1, disk = 4 }
+    jenkins-master     = { id = 302, ip = "192.168.20.32", mem = 1024, cores = 1, disk = 10 }
+    jenkins-agent      = { id = 303, ip = "192.168.20.33", mem = 3072, cores = 2, disk = 8 }
   }
 }
 
@@ -32,6 +32,6 @@ moved {
 }
 
 moved {
-  from = proxmox_virtual_environment_container.node["ansible-controller"]
+  from = proxmox_virtual_environment_container.node["sonarqube"]
   to   = module.lxc["sonarqube"].proxmox_virtual_environment_container.this
 }
